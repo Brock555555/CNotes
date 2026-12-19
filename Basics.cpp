@@ -1,9 +1,9 @@
-#include <iostream> //Preprocessor directives
+#include <iostream> //Preprocessor directives, like an improt of packages, IO is specifically input/output
 #include <string>
 #include <tuple>
 
 
-int Number(){
+int Number(){//a function that returns an integer
     return 0000;
 }
 
@@ -137,5 +137,5 @@ int main(){
     std::cout << std::get<0>(tuple1) << std::endl;
 
 
-    return 0;
+    return 0;//always need to return some integer in main, this becomes a means of error checking, 0 means OK, others represent other actions
 }
